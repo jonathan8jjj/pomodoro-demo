@@ -1,5 +1,5 @@
 ## 我的改造版番茄鐘 (My Customized Pomodoro)
-Live Website: https://<你的GitHub帳號>.github.io/pomodoro-demo/
+Live Website: https://<jonathan8jjj>.github.io/pomodoro-demo/
 
 ### 我做了哪些修改 (What I Changed)
 1. 將介面文字、按鈕與狀態提示改為繁體中文。
